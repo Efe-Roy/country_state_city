@@ -1,0 +1,1496 @@
+[
+  {
+    "id": "4",
+    "sortname": "AF",
+    "country": "Afghanistan",
+    "nationality": "Afghan"
+  },
+  {
+    "id": "248",
+    "sortname": "AX",
+    "country": "\u00c5land Islands",
+    "nationality": "\u00c5land Island"
+  },
+  {
+    "id": "8",
+    "sortname": "AL",
+    "country": "Albania",
+    "nationality": "Albanian"
+  },
+  {
+    "id": "12",
+    "sortname": "DZ",
+    "country": "Algeria",
+    "nationality": "Algerian"
+  },
+  {
+    "id": "16",
+    "sortname": "AS",
+    "country": "American Samoa",
+    "nationality": "American Samoan"
+  },
+  {
+    "id": "20",
+    "sortname": "AD",
+    "country": "Andorra",
+    "nationality": "Andorran"
+  },
+  {
+    "id": "24",
+    "sortname": "AO",
+    "country": "Angola",
+    "nationality": "Angolan"
+  },
+  {
+    "id": "660",
+    "sortname": "AI",
+    "country": "Anguilla",
+    "nationality": "Anguillan"
+  },
+  {
+    "id": "10",
+    "sortname": "AQ",
+    "country": "Antarctica",
+    "nationality": "Antarctic"
+  },
+  {
+    "id": "28",
+    "sortname": "AG",
+    "country": "Antigua and Barbuda",
+    "nationality": "Antiguan or Barbudan"
+  },
+  {
+    "id": "32",
+    "sortname": "AR",
+    "country": "Argentina",
+    "nationality": "Argentine"
+  },
+  {
+    "id": "51",
+    "sortname": "AM",
+    "country": "Armenia",
+    "nationality": "Armenian"
+  },
+  {
+    "id": "533",
+    "sortname": "AW",
+    "country": "Aruba",
+    "nationality": "Aruban"
+  },
+  {
+    "id": "36",
+    "sortname": "AU",
+    "country": "Australia",
+    "nationality": "Australian"
+  },
+  {
+    "id": "40",
+    "sortname": "AT",
+    "country": "Austria",
+    "nationality": "Austrian"
+  },
+  {
+    "id": "31",
+    "sortname": "AZ",
+    "country": "Azerbaijan",
+    "nationality": "Azerbaijani, Azeri"
+  },
+  {
+    "id": "44",
+    "sortname": "BS",
+    "country": "Bahamas",
+    "nationality": "Bahamian"
+  },
+  {
+    "id": "48",
+    "sortname": "BH",
+    "country": "Bahrain",
+    "nationality": "Bahraini"
+  },
+  {
+    "id": "50",
+    "sortname": "BD",
+    "country": "Bangladesh",
+    "nationality": "Bangladeshi"
+  },
+  {
+    "id": "52",
+    "sortname": "BB",
+    "country": "Barbados",
+    "nationality": "Barbadian"
+  },
+  {
+    "id": "112",
+    "sortname": "BY",
+    "country": "Belarus",
+    "nationality": "Belarusian"
+  },
+  {
+    "id": "56",
+    "sortname": "BE",
+    "country": "Belgium",
+    "nationality": "Belgian"
+  },
+  {
+    "id": "84",
+    "sortname": "BZ",
+    "country": "Belize",
+    "nationality": "Belizean"
+  },
+  {
+    "id": "204",
+    "sortname": "BJ",
+    "country": "Benin",
+    "nationality": "Beninese, Beninois"
+  },
+  {
+    "id": "60",
+    "sortname": "BM",
+    "country": "Bermuda",
+    "nationality": "Bermudian, Bermudan"
+  },
+  {
+    "id": "64",
+    "sortname": "BT",
+    "country": "Bhutan",
+    "nationality": "Bhutanese"
+  },
+  {
+    "id": "68",
+    "sortname": "BO",
+    "country": "Bolivia (Plurinational State of)",
+    "nationality": "Bolivian"
+  },
+  {
+    "id": "535",
+    "sortname": "BQ",
+    "country": "Bonaire, Sint Eustatius and Saba",
+    "nationality": "Bonaire"
+  },
+  {
+    "id": "70",
+    "sortname": "BA",
+    "country": "Bosnia and Herzegovina",
+    "nationality": "Bosnian or Herzegovinian"
+  },
+  {
+    "id": "72",
+    "sortname": "BW",
+    "country": "Botswana",
+    "nationality": "Motswana, Botswanan"
+  },
+  {
+    "id": "74",
+    "sortname": "BV",
+    "country": "Bouvet Island",
+    "nationality": "Bouvet Island"
+  },
+  {
+    "id": "76",
+    "sortname": "BR",
+    "country": "Brazil",
+    "nationality": "Brazilian"
+  },
+  {
+    "id": "86",
+    "sortname": "IO",
+    "country": "British Indian Ocean Territory",
+    "nationality": "BIOT"
+  },
+  {
+    "id": "96",
+    "sortname": "BN",
+    "country": "Brunei Darussalam",
+    "nationality": "Bruneian"
+  },
+  {
+    "id": "100",
+    "sortname": "BG",
+    "country": "Bulgaria",
+    "nationality": "Bulgarian"
+  },
+  {
+    "id": "854",
+    "sortname": "BF",
+    "country": "Burkina Faso",
+    "nationality": "Burkinab\u00e9"
+  },
+  {
+    "id": "108",
+    "sortname": "BI",
+    "country": "Burundi",
+    "nationality": "Burundian"
+  },
+  {
+    "id": "132",
+    "sortname": "CV",
+    "country": "Cabo Verde",
+    "nationality": "Cabo Verdean"
+  },
+  {
+    "id": "116",
+    "sortname": "KH",
+    "country": "Cambodia",
+    "nationality": "Cambodian"
+  },
+  {
+    "id": "120",
+    "sortname": "CM",
+    "country": "Cameroon",
+    "nationality": "Cameroonian"
+  },
+  {
+    "id": "124",
+    "sortname": "CA",
+    "country": "Canada",
+    "nationality": "Canadian"
+  },
+  {
+    "id": "136",
+    "sortname": "KY",
+    "country": "Cayman Islands",
+    "nationality": "Caymanian"
+  },
+  {
+    "id": "140",
+    "sortname": "CF",
+    "country": "Central African Republic",
+    "nationality": "Central African"
+  },
+  {
+    "id": "148",
+    "sortname": "TD",
+    "country": "Chad",
+    "nationality": "Chadian"
+  },
+  {
+    "id": "152",
+    "sortname": "CL",
+    "country": "Chile",
+    "nationality": "Chilean"
+  },
+  {
+    "id": "156",
+    "sortname": "CN",
+    "country": "China",
+    "nationality": "Chinese"
+  },
+  {
+    "id": "162",
+    "sortname": "CX",
+    "country": "Christmas Island",
+    "nationality": "Christmas Island"
+  },
+  {
+    "id": "166",
+    "sortname": "CC",
+    "country": "Cocos (Keeling) Islands",
+    "nationality": "Cocos Island"
+  },
+  {
+    "id": "170",
+    "sortname": "CO",
+    "country": "Colombia",
+    "nationality": "Colombian"
+  },
+  {
+    "id": "174",
+    "sortname": "KM",
+    "country": "Comoros",
+    "nationality": "Comoran, Comorian"
+  },
+  {
+    "id": "178",
+    "sortname": "CG",
+    "country": "Congo (Republic of the)",
+    "nationality": "Congolese"
+  },
+  {
+    "id": "180",
+    "sortname": "CD",
+    "country": "Congo (Democratic Republic of the)",
+    "nationality": "Congolese"
+  },
+  {
+    "id": "184",
+    "sortname": "CK",
+    "country": "Cook Islands",
+    "nationality": "Cook Island"
+  },
+  {
+    "id": "188",
+    "sortname": "CR",
+    "country": "Costa Rica",
+    "nationality": "Costa Rican"
+  },
+  {
+    "id": "384",
+    "sortname": "CI",
+    "country": "C\u00f4te d'Ivoire",
+    "nationality": "Ivorian"
+  },
+  {
+    "id": "191",
+    "sortname": "HR",
+    "country": "Croatia",
+    "nationality": "Croatian"
+  },
+  {
+    "id": "192",
+    "sortname": "CU",
+    "country": "Cuba",
+    "nationality": "Cuban"
+  },
+  {
+    "id": "531",
+    "sortname": "CW",
+    "country": "Cura\u00e7ao",
+    "nationality": "Cura\u00e7aoan"
+  },
+  {
+    "id": "196",
+    "sortname": "CY",
+    "country": "Cyprus",
+    "nationality": "Cypriot"
+  },
+  {
+    "id": "203",
+    "sortname": "CZ",
+    "country": "Czech Republic",
+    "nationality": "Czech"
+  },
+  {
+    "id": "208",
+    "sortname": "DK",
+    "country": "Denmark",
+    "nationality": "Danish"
+  },
+  {
+    "id": "262",
+    "sortname": "DJ",
+    "country": "Djibouti",
+    "nationality": "Djiboutian"
+  },
+  {
+    "id": "212",
+    "sortname": "DM",
+    "country": "Dominica",
+    "nationality": "Dominican"
+  },
+  {
+    "id": "214",
+    "sortname": "DO",
+    "country": "Dominican Republic",
+    "nationality": "Dominican"
+  },
+  {
+    "id": "218",
+    "sortname": "EC",
+    "country": "Ecuador",
+    "nationality": "Ecuadorian"
+  },
+  {
+    "id": "818",
+    "sortname": "EG",
+    "country": "Egypt",
+    "nationality": "Egyptian"
+  },
+  {
+    "id": "222",
+    "sortname": "SV",
+    "country": "El Salvador",
+    "nationality": "Salvadoran"
+  },
+  {
+    "id": "226",
+    "sortname": "GQ",
+    "country": "Equatorial Guinea",
+    "nationality": "Equatorial Guinean, Equatoguinean"
+  },
+  {
+    "id": "232",
+    "sortname": "ER",
+    "country": "Eritrea",
+    "nationality": "Eritrean"
+  },
+  {
+    "id": "233",
+    "sortname": "EE",
+    "country": "Estonia",
+    "nationality": "Estonian"
+  },
+  {
+    "id": "231",
+    "sortname": "ET",
+    "country": "Ethiopia",
+    "nationality": "Ethiopian"
+  },
+  {
+    "id": "238",
+    "sortname": "FK",
+    "country": "Falkland Islands (Malvinas)",
+    "nationality": "Falkland Island"
+  },
+  {
+    "id": "234",
+    "sortname": "FO",
+    "country": "Faroe Islands",
+    "nationality": "Faroese"
+  },
+  {
+    "id": "242",
+    "sortname": "FJ",
+    "country": "Fiji",
+    "nationality": "Fijian"
+  },
+  {
+    "id": "246",
+    "sortname": "FI",
+    "country": "Finland",
+    "nationality": "Finnish"
+  },
+  {
+    "id": "250",
+    "sortname": "FR",
+    "country": "France",
+    "nationality": "French"
+  },
+  {
+    "id": "254",
+    "sortname": "GF",
+    "country": "French Guiana",
+    "nationality": "French Guianese"
+  },
+  {
+    "id": "258",
+    "sortname": "PF",
+    "country": "French Polynesia",
+    "nationality": "French Polynesian"
+  },
+  {
+    "id": "260",
+    "sortname": "TF",
+    "country": "French Southern Territories",
+    "nationality": "French Southern Territories"
+  },
+  {
+    "id": "266",
+    "sortname": "GA",
+    "country": "Gabon",
+    "nationality": "Gabonese"
+  },
+  {
+    "id": "270",
+    "sortname": "GM",
+    "country": "Gambia",
+    "nationality": "Gambian"
+  },
+  {
+    "id": "268",
+    "sortname": "GE",
+    "country": "Georgia",
+    "nationality": "Georgian"
+  },
+  {
+    "id": "276",
+    "sortname": "DE",
+    "country": "Germany",
+    "nationality": "German"
+  },
+  {
+    "id": "288",
+    "sortname": "GH",
+    "country": "Ghana",
+    "nationality": "Ghanaian"
+  },
+  {
+    "id": "292",
+    "sortname": "GI",
+    "country": "Gibraltar",
+    "nationality": "Gibraltar"
+  },
+  {
+    "id": "300",
+    "sortname": "GR",
+    "country": "Greece",
+    "nationality": "Greek, Hellenic"
+  },
+  {
+    "id": "304",
+    "sortname": "GL",
+    "country": "Greenland",
+    "nationality": "Greenlandic"
+  },
+  {
+    "id": "308",
+    "sortname": "GD",
+    "country": "Grenada",
+    "nationality": "Grenadian"
+  },
+  {
+    "id": "312",
+    "sortname": "GP",
+    "country": "Guadeloupe",
+    "nationality": "Guadeloupe"
+  },
+  {
+    "id": "316",
+    "sortname": "GU",
+    "country": "Guam",
+    "nationality": "Guamanian, Guambat"
+  },
+  {
+    "id": "320",
+    "sortname": "GT",
+    "country": "Guatemala",
+    "nationality": "Guatemalan"
+  },
+  {
+    "id": "831",
+    "sortname": "GG",
+    "country": "Guernsey",
+    "nationality": "Channel Island"
+  },
+  {
+    "id": "324",
+    "sortname": "GN",
+    "country": "Guinea",
+    "nationality": "Guinean"
+  },
+  {
+    "id": "624",
+    "sortname": "GW",
+    "country": "Guinea-Bissau",
+    "nationality": "Bissau-Guinean"
+  },
+  {
+    "id": "328",
+    "sortname": "GY",
+    "country": "Guyana",
+    "nationality": "Guyanese"
+  },
+  {
+    "id": "332",
+    "sortname": "HT",
+    "country": "Haiti",
+    "nationality": "Haitian"
+  },
+  {
+    "id": "334",
+    "sortname": "HM",
+    "country": "Heard Island and McDonald Islands",
+    "nationality": "Heard Island or McDonald Islands"
+  },
+  {
+    "id": "336",
+    "sortname": "VA",
+    "country": "Vatican City State",
+    "nationality": "Vatican"
+  },
+  {
+    "id": "340",
+    "sortname": "HN",
+    "country": "Honduras",
+    "nationality": "Honduran"
+  },
+  {
+    "id": "344",
+    "sortname": "HK",
+    "country": "Hong Kong",
+    "nationality": "Hong Kong, Hong Kongese"
+  },
+  {
+    "id": "348",
+    "sortname": "HU",
+    "country": "Hungary",
+    "nationality": "Hungarian, Magyar"
+  },
+  {
+    "id": "352",
+    "sortname": "IS",
+    "country": "Iceland",
+    "nationality": "Icelandic"
+  },
+  {
+    "id": "356",
+    "sortname": "IN",
+    "country": "India",
+    "nationality": "Indian"
+  },
+  {
+    "id": "360",
+    "sortname": "ID",
+    "country": "Indonesia",
+    "nationality": "Indonesian"
+  },
+  {
+    "id": "364",
+    "sortname": "IR",
+    "country": "Iran",
+    "nationality": "Iranian, Persian"
+  },
+  {
+    "id": "368",
+    "sortname": "IQ",
+    "country": "Iraq",
+    "nationality": "Iraqi"
+  },
+  {
+    "id": "372",
+    "sortname": "IE",
+    "country": "Ireland",
+    "nationality": "Irish"
+  },
+  {
+    "id": "833",
+    "sortname": "IM",
+    "country": "Isle of Man",
+    "nationality": "Manx"
+  },
+  {
+    "id": "376",
+    "sortname": "IL",
+    "country": "Israel",
+    "nationality": "Israeli"
+  },
+  {
+    "id": "380",
+    "sortname": "IT",
+    "country": "Italy",
+    "nationality": "Italian"
+  },
+  {
+    "id": "388",
+    "sortname": "JM",
+    "country": "Jamaica",
+    "nationality": "Jamaican"
+  },
+  {
+    "id": "392",
+    "sortname": "JP",
+    "country": "Japan",
+    "nationality": "Japanese"
+  },
+  {
+    "id": "832",
+    "sortname": "JE",
+    "country": "Jersey",
+    "nationality": "Channel Island"
+  },
+  {
+    "id": "400",
+    "sortname": "JO",
+    "country": "Jordan",
+    "nationality": "Jordanian"
+  },
+  {
+    "id": "398",
+    "sortname": "KZ",
+    "country": "Kazakhstan",
+    "nationality": "Kazakhstani, Kazakh"
+  },
+  {
+    "id": "404",
+    "sortname": "KE",
+    "country": "Kenya",
+    "nationality": "Kenyan"
+  },
+  {
+    "id": "296",
+    "sortname": "KI",
+    "country": "Kiribati",
+    "nationality": "I-Kiribati"
+  },
+  {
+    "id": "408",
+    "sortname": "KP",
+    "country": "Korea (Democratic People's Republic of)",
+    "nationality": "North Korean"
+  },
+  {
+    "id": "410",
+    "sortname": "KR",
+    "country": "Korea (Republic of)",
+    "nationality": "South Korean"
+  },
+  {
+    "id": "414",
+    "sortname": "KW",
+    "country": "Kuwait",
+    "nationality": "Kuwaiti"
+  },
+  {
+    "id": "417",
+    "sortname": "KG",
+    "country": "Kyrgyzstan",
+    "nationality": "Kyrgyzstani, Kyrgyz, Kirgiz, Kirghiz"
+  },
+  {
+    "id": "418",
+    "sortname": "LA",
+    "country": "Lao People's Democratic Republic",
+    "nationality": "Lao, Laotian"
+  },
+  {
+    "id": "428",
+    "sortname": "LV",
+    "country": "Latvia",
+    "nationality": "Latvian"
+  },
+  {
+    "id": "422",
+    "sortname": "LB",
+    "country": "Lebanon",
+    "nationality": "Lebanese"
+  },
+  {
+    "id": "426",
+    "sortname": "LS",
+    "country": "Lesotho",
+    "nationality": "Basotho"
+  },
+  {
+    "id": "430",
+    "sortname": "LR",
+    "country": "Liberia",
+    "nationality": "Liberian"
+  },
+  {
+    "id": "434",
+    "sortname": "LY",
+    "country": "Libya",
+    "nationality": "Libyan"
+  },
+  {
+    "id": "438",
+    "sortname": "LI",
+    "country": "Liechtenstein",
+    "nationality": "Liechtenstein"
+  },
+  {
+    "id": "440",
+    "sortname": "LT",
+    "country": "Lithuania",
+    "nationality": "Lithuanian"
+  },
+  {
+    "id": "442",
+    "sortname": "LU",
+    "country": "Luxembourg",
+    "nationality": "Luxembourg, Luxembourgish"
+  },
+  {
+    "id": "446",
+    "sortname": "MO",
+    "country": "Macao",
+    "nationality": "Macanese, Chinese"
+  },
+  {
+    "id": "807",
+    "sortname": "MK",
+    "country": "Macedonia (the former Yugoslav Republic of)",
+    "nationality": "Macedonian"
+  },
+  {
+    "id": "450",
+    "sortname": "MG",
+    "country": "Madagascar",
+    "nationality": "Malagasy"
+  },
+  {
+    "id": "454",
+    "sortname": "MW",
+    "country": "Malawi",
+    "nationality": "Malawian"
+  },
+  {
+    "id": "458",
+    "sortname": "MY",
+    "country": "Malaysia",
+    "nationality": "Malaysian"
+  },
+  {
+    "id": "462",
+    "sortname": "MV",
+    "country": "Maldives",
+    "nationality": "Maldivian"
+  },
+  {
+    "id": "466",
+    "sortname": "ML",
+    "country": "Mali",
+    "nationality": "Malian, Malinese"
+  },
+  {
+    "id": "470",
+    "sortname": "MT",
+    "country": "Malta",
+    "nationality": "Maltese"
+  },
+  {
+    "id": "584",
+    "sortname": "MH",
+    "country": "Marshall Islands",
+    "nationality": "Marshallese"
+  },
+  {
+    "id": "474",
+    "sortname": "MQ",
+    "country": "Martinique",
+    "nationality": "Martiniquais, Martinican"
+  },
+  {
+    "id": "478",
+    "sortname": "MR",
+    "country": "Mauritania",
+    "nationality": "Mauritanian"
+  },
+  {
+    "id": "480",
+    "sortname": "MU",
+    "country": "Mauritius",
+    "nationality": "Mauritian"
+  },
+  {
+    "id": "175",
+    "sortname": "YT",
+    "country": "Mayotte",
+    "nationality": "Mahoran"
+  },
+  {
+    "id": "484",
+    "sortname": "MX",
+    "country": "Mexico",
+    "nationality": "Mexican"
+  },
+  {
+    "id": "583",
+    "sortname": "FM",
+    "country": "Micronesia (Federated States of)",
+    "nationality": "Micronesian"
+  },
+  {
+    "id": "498",
+    "sortname": "MD",
+    "country": "Moldova (Republic of)",
+    "nationality": "Moldovan"
+  },
+  {
+    "id": "492",
+    "sortname": "MC",
+    "country": "Monaco",
+    "nationality": "Mon\u00e9gasque, Monacan"
+  },
+  {
+    "id": "496",
+    "sortname": "MN",
+    "country": "Mongolia",
+    "nationality": "Mongolian"
+  },
+  {
+    "id": "499",
+    "sortname": "ME",
+    "country": "Montenegro",
+    "nationality": "Montenegrin"
+  },
+  {
+    "id": "500",
+    "sortname": "MS",
+    "country": "Montserrat",
+    "nationality": "Montserratian"
+  },
+  {
+    "id": "504",
+    "sortname": "MA",
+    "country": "Morocco",
+    "nationality": "Moroccan"
+  },
+  {
+    "id": "508",
+    "sortname": "MZ",
+    "country": "Mozambique",
+    "nationality": "Mozambican"
+  },
+  {
+    "id": "104",
+    "sortname": "MM",
+    "country": "Myanmar",
+    "nationality": "Burmese"
+  },
+  {
+    "id": "516",
+    "sortname": "NA",
+    "country": "Namibia",
+    "nationality": "Namibian"
+  },
+  {
+    "id": "520",
+    "sortname": "NR",
+    "country": "Nauru",
+    "nationality": "Nauruan"
+  },
+  {
+    "id": "524",
+    "sortname": "NP",
+    "country": "Nepal",
+    "nationality": "Nepali, Nepalese"
+  },
+  {
+    "id": "528",
+    "sortname": "NL",
+    "country": "Netherlands",
+    "nationality": "Dutch, Netherlandic"
+  },
+  {
+    "id": "540",
+    "sortname": "NC",
+    "country": "New Caledonia",
+    "nationality": "New Caledonian"
+  },
+  {
+    "id": "554",
+    "sortname": "NZ",
+    "country": "New Zealand",
+    "nationality": "New Zealand, NZ"
+  },
+  {
+    "id": "558",
+    "sortname": "NI",
+    "country": "Nicaragua",
+    "nationality": "Nicaraguan"
+  },
+  {
+    "id": "562",
+    "sortname": "NE",
+    "country": "Niger",
+    "nationality": "Nigerien"
+  },
+  {
+    "id": "566",
+    "sortname": "NG",
+    "country": "Nigeria",
+    "nationality": "Nigerian"
+  },
+  {
+    "id": "570",
+    "sortname": "NU",
+    "country": "Niue",
+    "nationality": "Niuean"
+  },
+  {
+    "id": "574",
+    "sortname": "NF",
+    "country": "Norfolk Island",
+    "nationality": "Norfolk Island"
+  },
+  {
+    "id": "580",
+    "sortname": "MP",
+    "country": "Northern Mariana Islands",
+    "nationality": "Northern Marianan"
+  },
+  {
+    "id": "578",
+    "sortname": "NO",
+    "country": "Norway",
+    "nationality": "Norwegian"
+  },
+  {
+    "id": "512",
+    "sortname": "OM",
+    "country": "Oman",
+    "nationality": "Omani"
+  },
+  {
+    "id": "586",
+    "sortname": "PK",
+    "country": "Pakistan",
+    "nationality": "Pakistani"
+  },
+  {
+    "id": "585",
+    "sortname": "PW",
+    "country": "Palau",
+    "nationality": "Palauan"
+  },
+  {
+    "id": "275",
+    "sortname": "PS",
+    "country": "Palestine, State of",
+    "nationality": "Palestinian"
+  },
+  {
+    "id": "591",
+    "sortname": "PA",
+    "country": "Panama",
+    "nationality": "Panamanian"
+  },
+  {
+    "id": "598",
+    "sortname": "PG",
+    "country": "Papua New Guinea",
+    "nationality": "Papua New Guinean, Papuan"
+  },
+  {
+    "id": "600",
+    "sortname": "PY",
+    "country": "Paraguay",
+    "nationality": "Paraguayan"
+  },
+  {
+    "id": "604",
+    "sortname": "PE",
+    "country": "Peru",
+    "nationality": "Peruvian"
+  },
+  {
+    "id": "608",
+    "sortname": "PH",
+    "country": "Philippines",
+    "nationality": "Philippine, Filipino"
+  },
+  {
+    "id": "612",
+    "sortname": "PN",
+    "country": "Pitcairn",
+    "nationality": "Pitcairn Island"
+  },
+  {
+    "id": "616",
+    "sortname": "PL",
+    "country": "Poland",
+    "nationality": "Polish"
+  },
+  {
+    "id": "620",
+    "sortname": "PT",
+    "country": "Portugal",
+    "nationality": "Portuguese"
+  },
+  {
+    "id": "630",
+    "sortname": "PR",
+    "country": "Puerto Rico",
+    "nationality": "Puerto Rican"
+  },
+  {
+    "id": "634",
+    "sortname": "QA",
+    "country": "Qatar",
+    "nationality": "Qatari"
+  },
+  {
+    "id": "638",
+    "sortname": "RE",
+    "country": "R\u00e9union",
+    "nationality": "R\u00e9unionese, R\u00e9unionnais"
+  },
+  {
+    "id": "642",
+    "sortname": "RO",
+    "country": "Romania",
+    "nationality": "Romanian"
+  },
+  {
+    "id": "643",
+    "sortname": "RU",
+    "country": "Russian Federation",
+    "nationality": "Russian"
+  },
+  {
+    "id": "646",
+    "sortname": "RW",
+    "country": "Rwanda",
+    "nationality": "Rwandan"
+  },
+  {
+    "id": "652",
+    "sortname": "BL",
+    "country": "Saint Barth\u00e9lemy",
+    "nationality": "Barth\u00e9lemois"
+  },
+  {
+    "id": "654",
+    "sortname": "SH",
+    "country": "Saint Helena, Ascension and Tristan da Cunha",
+    "nationality": "Saint Helenian"
+  },
+  {
+    "id": "659",
+    "sortname": "KN",
+    "country": "Saint Kitts and Nevis",
+    "nationality": "Kittitian or Nevisian"
+  },
+  {
+    "id": "662",
+    "sortname": "LC",
+    "country": "Saint Lucia",
+    "nationality": "Saint Lucian"
+  },
+  {
+    "id": "663",
+    "sortname": "MF",
+    "country": "Saint Martin (French part)",
+    "nationality": "Saint-Martinoise"
+  },
+  {
+    "id": "666",
+    "sortname": "PM",
+    "country": "Saint Pierre and Miquelon",
+    "nationality": "Saint-Pierrais or Miquelonnais"
+  },
+  {
+    "id": "670",
+    "sortname": "VC",
+    "country": "Saint Vincent and the Grenadines",
+    "nationality": "Saint Vincentian, Vincentian"
+  },
+  {
+    "id": "882",
+    "sortname": "WS",
+    "country": "Samoa",
+    "nationality": "Samoan"
+  },
+  {
+    "id": "674",
+    "sortname": "SM",
+    "country": "San Marino",
+    "nationality": "Sammarinese"
+  },
+  {
+    "id": "678",
+    "sortname": "ST",
+    "country": "Sao Tome and Principe",
+    "nationality": "S\u00e3o Tom\u00e9an"
+  },
+  {
+    "id": "682",
+    "sortname": "SA",
+    "country": "Saudi Arabia",
+    "nationality": "Saudi, Saudi Arabian"
+  },
+  {
+    "id": "686",
+    "sortname": "SN",
+    "country": "Senegal",
+    "nationality": "Senegalese"
+  },
+  {
+    "id": "688",
+    "sortname": "RS",
+    "country": "Serbia",
+    "nationality": "Serbian"
+  },
+  {
+    "id": "690",
+    "sortname": "SC",
+    "country": "Seychelles",
+    "nationality": "Seychellois"
+  },
+  {
+    "id": "694",
+    "sortname": "SL",
+    "country": "Sierra Leone",
+    "nationality": "Sierra Leonean"
+  },
+  {
+    "id": "702",
+    "sortname": "SG",
+    "country": "Singapore",
+    "nationality": "Singaporean"
+  },
+  {
+    "id": "534",
+    "sortname": "SX",
+    "country": "Sint Maarten (Dutch part)",
+    "nationality": "Sint Maarten"
+  },
+  {
+    "id": "703",
+    "sortname": "SK",
+    "country": "Slovakia",
+    "nationality": "Slovak"
+  },
+  {
+    "id": "705",
+    "sortname": "SI",
+    "country": "Slovenia",
+    "nationality": "Slovenian, Slovene"
+  },
+  {
+    "id": "90",
+    "sortname": "SB",
+    "country": "Solomon Islands",
+    "nationality": "Solomon Island"
+  },
+  {
+    "id": "706",
+    "sortname": "SO",
+    "country": "Somalia",
+    "nationality": "Somali, Somalian"
+  },
+  {
+    "id": "710",
+    "sortname": "ZA",
+    "country": "South Africa",
+    "nationality": "South African"
+  },
+  {
+    "id": "239",
+    "sortname": "GS",
+    "country": "South Georgia and the South Sandwich Islands",
+    "nationality": "South Georgia or South Sandwich Islands"
+  },
+  {
+    "id": "728",
+    "sortname": "SS",
+    "country": "South Sudan",
+    "nationality": "South Sudanese"
+  },
+  {
+    "id": "724",
+    "sortname": "ES",
+    "country": "Spain",
+    "nationality": "Spanish"
+  },
+  {
+    "id": "144",
+    "sortname": "LK",
+    "country": "Sri Lanka",
+    "nationality": "Sri Lankan"
+  },
+  {
+    "id": "729",
+    "sortname": "SD",
+    "country": "Sudan",
+    "nationality": "Sudanese"
+  },
+  {
+    "id": "740",
+    "sortname": "SR",
+    "country": "Suriname",
+    "nationality": "Surinamese"
+  },
+  {
+    "id": "744",
+    "sortname": "SJ",
+    "country": "Svalbard and Jan Mayen",
+    "nationality": "Svalbard"
+  },
+  {
+    "id": "748",
+    "sortname": "SZ",
+    "country": "Swaziland",
+    "nationality": "Swazi"
+  },
+  {
+    "id": "752",
+    "sortname": "SE",
+    "country": "Sweden",
+    "nationality": "Swedish"
+  },
+  {
+    "id": "756",
+    "sortname": "CH",
+    "country": "Switzerland",
+    "nationality": "Swiss"
+  },
+  {
+    "id": "760",
+    "sortname": "SY",
+    "country": "Syrian Arab Republic",
+    "nationality": "Syrian"
+  },
+  {
+    "id": "158",
+    "sortname": "TW",
+    "country": "Taiwan, Province of China",
+    "nationality": "Chinese, Taiwanese"
+  },
+  {
+    "id": "762",
+    "sortname": "TJ",
+    "country": "Tajikistan",
+    "nationality": "Tajikistani"
+  },
+  {
+    "id": "834",
+    "sortname": "TZ",
+    "country": "Tanzania, United Republic of",
+    "nationality": "Tanzanian"
+  },
+  {
+    "id": "764",
+    "sortname": "TH",
+    "country": "Thailand",
+    "nationality": "Thai"
+  },
+  {
+    "id": "626",
+    "sortname": "TL",
+    "country": "Timor-Leste",
+    "nationality": "Timorese"
+  },
+  {
+    "id": "768",
+    "sortname": "TG",
+    "country": "Togo",
+    "nationality": "Togolese"
+  },
+  {
+    "id": "772",
+    "sortname": "TK",
+    "country": "Tokelau",
+    "nationality": "Tokelauan"
+  },
+  {
+    "id": "776",
+    "sortname": "TO",
+    "country": "Tonga",
+    "nationality": "Tongan"
+  },
+  {
+    "id": "780",
+    "sortname": "TT",
+    "country": "Trinidad and Tobago",
+    "nationality": "Trinidadian or Tobagonian"
+  },
+  {
+    "id": "788",
+    "sortname": "TN",
+    "country": "Tunisia",
+    "nationality": "Tunisian"
+  },
+  {
+    "id": "792",
+    "sortname": "TR",
+    "country": "Turkey",
+    "nationality": "Turkish"
+  },
+  {
+    "id": "795",
+    "sortname": "TM",
+    "country": "Turkmenistan",
+    "nationality": "Turkmen"
+  },
+  {
+    "id": "796",
+    "sortname": "TC",
+    "country": "Turks and Caicos Islands",
+    "nationality": "Turks and Caicos Island"
+  },
+  {
+    "id": "798",
+    "sortname": "TV",
+    "country": "Tuvalu",
+    "nationality": "Tuvaluan"
+  },
+  {
+    "id": "800",
+    "sortname": "UG",
+    "country": "Uganda",
+    "nationality": "Ugandan"
+  },
+  {
+    "id": "804",
+    "sortname": "UA",
+    "country": "Ukraine",
+    "nationality": "Ukrainian"
+  },
+  {
+    "id": "784",
+    "sortname": "AE",
+    "country": "United Arab Emirates",
+    "nationality": "Emirati, Emirian, Emiri"
+  },
+  {
+    "id": "826",
+    "sortname": "GB",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "nationality": "British, UK"
+  },
+  {
+    "id": "581",
+    "sortname": "UM",
+    "country": "United States Minor Outlying Islands",
+    "nationality": "American"
+  },
+  {
+    "id": "840",
+    "sortname": "US",
+    "country": "United States of America",
+    "nationality": "American"
+  },
+  {
+    "id": "858",
+    "sortname": "UY",
+    "country": "Uruguay",
+    "nationality": "Uruguayan"
+  },
+  {
+    "id": "860",
+    "sortname": "UZ",
+    "country": "Uzbekistan",
+    "nationality": "Uzbekistani, Uzbek"
+  },
+  {
+    "id": "548",
+    "sortname": "VU",
+    "country": "Vanuatu",
+    "nationality": "Ni-Vanuatu, Vanuatuan"
+  },
+  {
+    "id": "862",
+    "sortname": "VE",
+    "country": "Venezuela (Bolivarian Republic of)",
+    "nationality": "Venezuelan"
+  },
+  {
+    "id": "704",
+    "sortname": "VN",
+    "country": "Vietnam",
+    "nationality": "Vietnamese"
+  },
+  {
+    "id": "92",
+    "sortname": "VG",
+    "country": "Virgin Islands (British)",
+    "nationality": "British Virgin Island"
+  },
+  {
+    "id": "850",
+    "sortname": "VI",
+    "country": "Virgin Islands (U.S.)",
+    "nationality": "U.S. Virgin Island"
+  },
+  {
+    "id": "876",
+    "sortname": "WF",
+    "country": "Wallis and Futuna",
+    "nationality": "Wallis and Futuna, Wallisian or Futunan"
+  },
+  {
+    "id": "732",
+    "sortname": "EH",
+    "country": "Western Sahara",
+    "nationality": "Sahrawi, Sahrawian, Sahraouian"
+  },
+  {
+    "id": "887",
+    "sortname": "YE",
+    "country": "Yemen",
+    "nationality": "Yemeni"
+  },
+  {
+    "id": "894",
+    "sortname": "ZM",
+    "country": "Zambia",
+    "nationality": "Zambian"
+  },
+  {
+    "id": "716",
+    "sortname": "ZW",
+    "country": "Zimbabwe",
+    "nationality": "Zimbabwean"
+  }
+]
